@@ -3,13 +3,13 @@ import { InvoiceData } from './types';
 export const INITIAL_INVOICE_DATA: InvoiceData = {
   sellerNameEn: "FAITHRUIT INTERNATIONAL LIMITED",
   sellerNameCn: "德實國際有限公司",
-  sellerAddress: "Flat/Rm A, 12/F, Flying Enterprise Centre, 123 Nathan Road, Kowloon, HK",
+  sellerAddress: "Flat 1111, */F, Ho King Commercial Centre, 2-16 Fa Yuen Street, Mong Kok, Hong Kong", //
   sellerEmail: "accounts@faithruit.com",
   sellerPhone: "+852 2345 6789",
 
-  buyerNameEn: "Beijing Pentakill Technology Co., Ltd.",
-  buyerNameCn: "北京超神科技有限责任公司",
-  buyerAddress: "No. 88, Tianshan Street, High-tech Zone, Shijiazhuang, Hebei, China",
+  buyerNameEn: "Hong Kong *** Technology Co., Ltd.",
+  buyerNameCn: "香港***科技有限责任公司",
+  buyerAddress: "Flat 1111, */F, Ho King Commercial Centre, 2-16 Fa Yuen Street, Mong Kok, Hong Kong",
   buyerAttn: "Accounts Payable Department",
 
   invoiceNumber: "INV-2026-001",
