@@ -1,0 +1,5 @@
+{
+  "name": "HK Enterprise Invoice Generator",
+  "description": "A professional, compliant invoice generator tailored for Hong Kong companies billing Mainland China clients. Features bilingual support, cross-border RMB handling, and PDF export.",
+  "requestFramePermissions": []
+}
